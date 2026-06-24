@@ -10,7 +10,7 @@ and provides personalized study advice based on individual habits.
 ## Features
 - Exploratory Data Analysis with visualizations
 - Data cleaning and preprocessing
-- ML model trained on 8,000 student records
+- ML model trained on 10,000 student records
 - 80/20 train-test split
 - AI Study Advisor with personalized suggestions
 
